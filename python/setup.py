@@ -387,6 +387,7 @@ if setup_spec.type == SetupType.RAY:
                 "meson",
                 "pybind11",
                 "hf_transfer",
+                "huggingface_hub>=0.34.0",
             ]
             + setup_spec.extras["data"]
             + setup_spec.extras["serve"]
